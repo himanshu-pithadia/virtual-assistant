@@ -76,7 +76,7 @@ elif 'time' in query:
     speak(f"sir!the time is {strTime}")
 
 elif 'open chrome' in query:
-    chromePath="C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe"
+    chromePath=""
     os.startfile(chromePath)
 
 
